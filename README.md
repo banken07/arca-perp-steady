@@ -1,6 +1,6 @@
 # Arca Perp Steady
 
-![make.fun](https://make.fun/badge/predicted-perps-week-01.svg) ![rank](https://make.fun/badge/predicted-perps-week-01/banken07/arca-perp-steady/rank.svg)
+![make.fun](https://make.fun/badge/predicted-perps-week-01.svg) ![rank](https://make.fun/badge/predicted-perps-week-01/banken07/arca-perp-steady/rank.svg) ![reward](https://make.fun/badge/predicted-perps-week-01/banken07/arca-perp-steady/reward.svg)
 
 Live crypto perpetuals bot for the make.fun bounty
 [predicted-perps-week-01](https://make.fun/bounty/predicted-perps-week-01),
