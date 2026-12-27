@@ -1,5 +1,7 @@
 # Arca Perp Steady
 
+![make.fun](https://make.fun/badge/predicted-perps-week-01.svg) ![rank](https://make.fun/badge/predicted-perps-week-01/banken07/arca-perp-steady/rank.svg)
+
 Live crypto perpetuals bot for the make.fun bounty
 [predicted-perps-week-01](https://make.fun/bounty/predicted-perps-week-01),
 trading paper perps on predicted.gg (Hyperliquid venue symbols).
